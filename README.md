@@ -52,8 +52,8 @@ A private, open-source SIEM deployed in the cloud to monitor the hardened VM abo
 
 ## Get in touch
 
-- 💼 [LinkedIn](www.linkedin.com/in/olatunbosun-ajibola-11aa072a1)
-- 📧 [Email](ajibolabosun2@gmail.com)
+- 💼 [LinkedIn](https://www.linkedin.com/in/olatunbosun-ajibola-11aa072a1)
+- 📧 Email: ajibolabosun2@gmail.co)
 
 
 
