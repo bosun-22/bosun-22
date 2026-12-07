@@ -39,6 +39,9 @@ Layered network hardening of a cloud VM: restrictive NSG rules, Bastion for admi
 A private, open-source SIEM deployed in the cloud to monitor the hardened VM above. Covers deployment, Windows endpoint onboarding and detection validation.
 [Read the full write-up](https://docs.google.com/document/d/1cUJA5-Jfkkx9JuEQgYa11IcjcdCT222TIgDOLlgUHbo/edit?usp=sharing)
 
+### 🆔 IAM Zero Trust in Entra ID
+Identity and access management lab in Microsoft Entra ID, built on least privilege: Conditional Access (MFA, legacy-auth block, location-based admin block), approval-based just-in-time admin roles through PIM, and passkey-protected break-glass accounts. Each control was tested, and attacks (password spray, blocked admin sign-in, break-glass sign-in) were detected with KQL queries and Azure Monitor alerts, with full write-up and screenshots.
+[Read the full write-up](https://docs.google.com/document/d/1bVxNCxJXUU0uS9ZX1TSfjvBwe-fSKjViaT3rbrjbMWM/edit?usp=sharing)
 
 ## Education
 
